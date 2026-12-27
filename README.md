@@ -4,6 +4,8 @@
 
 <p align="center">Cam gibi görünen bir Minecraft Java launcher. Linux, Windows ve Android için.</p>
 
+<p align="center"><a href="https://talhastone.github.io/billur/"><b>İndirme sitesi</b></a> · <a href="#in-english">English</a></p>
+
 ## İndir
 
 | Sistem | Dosya |
@@ -12,6 +14,8 @@
 | Debian / Ubuntu | [billur_1.5.0_amd64.deb](https://github.com/Talhastone/billur/releases/download/minecraft-launcher/billur_1.5.0_amd64.deb) |
 | Arch Linux | [billur-1.5.0-1-any.pkg.tar.zst](https://github.com/Talhastone/billur/releases/download/minecraft-launcher/billur-1.5.0-1-any.pkg.tar.zst) |
 | Android 8+ (64 bit) | [Billur.apk](https://github.com/Talhastone/billur/releases/download/minecraft-launcher/Billur.apk) |
+
+iPhone / iPad sürümü yok.
 
 ![Ana ekran](docs/img/ana.png)
 
@@ -59,6 +63,14 @@ sh build/make_mod.sh      # oyun içi menü modu (JDK 21)
 
 Proje yeni. `.deb` paketinin kurulumu ve açılışı test edildi. Windows ve Android sürümleri henüz
 gerçek cihazda denenmedi. Hata bulursan [Issues](https://github.com/Talhastone/billur/issues) sekmesinden yaz.
+
+## In English
+
+Billur is a glassy-looking Minecraft Java launcher for Linux, Windows and Android. The desktop app has instances
+(Vanilla, Fabric, Quilt, Forge, NeoForge, OptiFine), a Modrinth browser and one-click performance presets.
+The Android build is an **Unofficial Modified Version** of Zalith Launcher 2 (GPL-3.0). The user interface of the
+desktop app is in Turkish. Windows and Android builds have not been tested on real devices yet.
+You need to own Minecraft. Not affiliated with Mojang or Microsoft.
 
 ---
 
