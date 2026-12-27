@@ -1,0 +1,49 @@
+{
+  "name": "billur",
+  "version": "1.5.0",
+  "description": "Billur - cam gibi Minecraft launcher",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/core.test.js",
+    "deb": "electron-builder --linux deb --x64 --publish never"
+  },
+  "keywords": [],
+  "author": {
+    "name": "Billur",
+    "email": "billur@localhost"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "adm-zip": "^0.6.1"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "homepage": "https://localhost/billur",
+  "build": {
+    "appId": "app.billur.launcher",
+    "productName": "Billur",
+    "files": [
+      "src/**"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "linux": {
+      "icon": "build/icon.png",
+      "category": "Game",
+      "executableName": "billur",
+      "synopsis": "Minecraft launcher",
+      "syncDesktopName": true
+    },
+    "deb": {
+      "artifactName": "billur_${version}_${arch}.deb",
+      "packageName": "billur"
+    },
+    "publish": null
+  },
+  "desktopName": "billur.desktop"
+}

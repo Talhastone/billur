@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "billur.menu.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientMixin",
+    "HudMixin",
+    "ButtonMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  }
+}

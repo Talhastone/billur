@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Billur Launcher — cam gibi Minecraft launcher</title>
+<meta name="description" content="Linux, Windows ve Android için yumuşak, cam görünümlü Minecraft Java launcher.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Billur Launcher">
+<meta property="og:description" content="Cam gibi Minecraft launcher: instance'lar, mod tarayıcı, FPS Boost. Linux, Windows, Android.">
+<meta property="og:url" content="https://talhastone.github.io/billur/">
+<meta property="og:image" content="https://talhastone.github.io/billur/img/ana.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#eef0ff;background:#0d0f1e;
+  background-image:radial-gradient(60rem 40rem at 0 0,#26306a 0,transparent 60%),radial-gradient(50rem 36rem at 100% 10%,#3f2560 0,transparent 60%),radial-gradient(60rem 30rem at 50% 100%,#123c44 0,transparent 65%);
+  min-height:100vh;padding:0 20px}
+main{max-width:980px;margin:0 auto;padding:56px 0 40px}
+header{text-align:center}
+.logo{width:112px;height:112px;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-8px)}}
+h1{font-size:clamp(2.2rem,7vw,3.4rem);line-height:1.15;margin:14px 0 6px}
+h2{font-size:1.4rem;margin:56px 0 16px}
+.lead{color:#b9bfe6;max-width:34rem;margin:0 auto}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.10),rgba(255,255,255,.04));border:1px solid rgba(255,255,255,.16);border-radius:22px;padding:18px}
+.get{margin-top:32px}
+a.dl{display:block;text-decoration:none;color:#0d1024;background:linear-gradient(135deg,#8ff0d2,#9cb2ff);border-radius:18px;padding:14px 16px;text-align:center;font-weight:700;transition:transform .15s}
+a.dl:hover,a.dl:focus-visible{transform:translateY(-2px)}
+a.dl small{display:block;font-weight:500;opacity:.75}
+a.dl.mine{outline:3px solid #fff;outline-offset:2px}
+img.shot{width:100%;height:auto;border-radius:18px;border:1px solid rgba(255,255,255,.16);display:block;margin-bottom:14px}
+h3{font-size:1.05rem;margin-bottom:4px}
+p,li{color:#c6cbee}
+ul{padding-left:20px}
+a{color:#9fe8ff}
+code{background:rgba(255,255,255,.1);border-radius:6px;padding:1px 6px;font-size:.9em;overflow-wrap:anywhere}
+footer{margin-top:56px;font-size:.85rem;color:#8d93bd;text-align:center}
+footer a{color:#a9b4ff}
+@media (prefers-reduced-motion:reduce){.logo{animation:none}a.dl{transition:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img class="logo" src="img/icon.png" alt="Billur simgesi" width="112" height="112">
+  <h1>Billur Launcher</h1>
+  <p class="lead">Cam gibi görünen bir Minecraft Java launcher. Linux, Windows ve Android için.</p>
+</header>
+
+<div class="grid get">
+  <a class="dl" data-os="win" href="https://github.com/Talhastone/billur/releases/download/minecraft-launcher/Billur-Kurulum-1.5.0.exe">Windows<small>.exe · 1,2 MB</small></a>
+  <a class="dl" data-os="deb" href="https://github.com/Talhastone/billur/releases/download/minecraft-launcher/billur_1.5.0_amd64.deb">Debian / Ubuntu<small>.deb · 1 MB</small></a>
+  <a class="dl" data-os="arch" href="https://github.com/Talhastone/billur/releases/download/minecraft-launcher/billur-1.5.0-1-any.pkg.tar.zst">Arch Linux<small>.pkg.tar.zst · 1 MB</small></a>
+  <a class="dl" data-os="android" href="https://github.com/Talhastone/billur/releases/download/minecraft-launcher/Billur.apk">Android<small>.apk · 183 MB · 64 bit</small></a>
+</div>
+
+<h2>Masaüstünden görüntüler</h2>
+<img class="shot" src="img/ana.png" alt="Billur ana ekranı: üç instance kartı" width="1180" height="760" loading="lazy">
+<img class="shot" src="img/instance.png" alt="Fabric instance ekranı: Billur Client ve FPS Boost" width="1180" height="760" loading="lazy">
+
+<h2>Masaüstünde neler var?</h2>
+<div class="grid">
+  <div class="glass"><h3>Instance'lar</h3><p>Vanilla, Fabric, Quilt, Forge, NeoForge ve OptiFine.</p></div>
+  <div class="glass"><h3>Mod tarayıcı</h3><p>Modrinth'ten mod arayıp instance'a kurma.</p></div>
+  <div class="glass"><h3>FPS Boost</h3><p>Eski ve güçlü bilgisayarlar için tek tıkla performans ayarı.</p></div>
+  <div class="glass"><h3>Hesaplar</h3><p>Offline, Ely.by ve Microsoft (kendi uygulama kimliğinle).</p></div>
+</div>
+
+<h2>Kurulum</h2>
+<div class="glass">
+  <ul>
+    <li><b>Windows:</b> kurulum sırasında internet gerekir. Dosya imzasız olduğu için Windows uyarı gösterebilir.</li>
+    <li><b>Debian / Ubuntu:</b> <code>sudo apt install ./billur_1.5.0_amd64.deb</code></li>
+    <li><b>Arch:</b> <code>sudo pacman -U billur-1.5.0-1-any.pkg.tar.zst</code></li>
+    <li><b>Android:</b> APK'yı indir, "bilinmeyen kaynak" iznini ver. Android 8 ve üstü.</li>
+  </ul>
+</div>
+
+<h2>Açık konuşalım</h2>
+<div class="glass">
+  <p>Proje yeni. Windows ve Android sürümleri henüz gerçek cihazda denenmedi. Bir sorun görürsen <a href="https://github.com/Talhastone/billur/issues">buradan yaz</a>.</p>
+  <p>Oynamak için Minecraft'a sahip olman gerekir.</p>
+</div>
+
+<footer>
+  <p>Android sürümü <a href="https://github.com/ZalithLauncher/ZalithLauncher2">Zalith Launcher 2</a> tabanlı, resmi olmayan değiştirilmiş bir sürümdür (Unofficial Modified Version), GPL-3.0. Zalith ekibiyle bağlantısı yoktur.
+  <a href="https://github.com/ZalithLauncher/ZalithLauncher2/tree/845301186f4de4481417e070a187862f4ebcc598">Üst kaynak</a> · <a href="https://github.com/Talhastone/billur/tree/main/android">Değişiklikler</a></p>
+  <p>Mojang veya Microsoft ile bağlantılı değildir. · <a href="https://github.com/Talhastone/billur">Kaynak kod</a></p>
+</footer>
+</main>
+<script>
+// Ziyaretçinin sistemine uyan indirme düğmesini vurgula.
+var ua = navigator.userAgent;
+var os = /Android/.test(ua) ? 'android' : /Windows/.test(ua) ? 'win' : /Ubuntu|Debian/.test(ua) ? 'deb' : null;
+if (os) document.querySelector('[data-os="' + os + '"]').classList.add('mine');
+</script>
+</body>
+</html>
